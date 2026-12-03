@@ -5,7 +5,7 @@ Experimenting with bits & atoms. Building agents at Amazon Robotics during the d
 ## Current projects
 - `<Unnamed>` - Experiments with components for wheeled robots, robotic arms & drones
 - [cat](https://x.com/moaazsidat/status/2021311267760124319?s=20) - Autonomous 3D printed platform for snow blowing & lawn mowing
-- [cad-to-bom)(https://cadtobom.dev) - Turn your CAD into a trackable parts list
+- [cad-to-bom](https://cadtobom.dev) - Turn your CAD into a trackable parts list
 - [muxscale](https://muxscale.com/) - Monitor and unblock your coding agents from your phone
 - [Storybookable](https://storybookable.com) - Custom children's books made with AI
 - [Tadabbur](https://tadabbur.xyz) - Learn Quranic Arabic
