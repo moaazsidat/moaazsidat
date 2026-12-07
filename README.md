@@ -9,7 +9,7 @@ Experimenting with bits & atoms. Building agents at Amazon Robotics during the d
 - [muxscale](https://muxscale.com/) - Monitor and unblock your coding agents from your phone
 - [Storybookable](https://storybookable.com) - Custom children's books made with AI
 - [Tadabbur](https://tadabbur.xyz) - Learn Quranic Arabic
-- [kitmux](https://github.com/moaazsidat/kitmux) - Session management for kitty terminal with coding agents in mind
+- [tabmux](https://github.com/moaazsidat/tabmux) - Session management for kitty terminal with coding agents in mind
 - [gpuvisor](https://github.com/moaazsidat/gpuvisor) - Quick view GPU stats in menubar on Linux
 
 
