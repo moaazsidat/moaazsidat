@@ -6,9 +6,10 @@ Experimenting with bits & atoms. Building agents at Amazon Robotics during the d
 - `<Unnamed>` - Experiments with components for wheeled robots, robotic arms & drones
 - [cat](https://x.com/moaazsidat/status/2021311267760124319?s=20) - Autonomous 3D printed platform for snow blowing & lawn mowing
 - [cad-to-bom](https://cadtobom.dev) - Turn your CAD into a trackable parts list
-- [muxscale](https://muxscale.com/) - Monitor and unblock your coding agents from your phone
+- [Longrider](https://longrider.moaazsidat.com/) - Open-world horse riding game
 - [Storybookable](https://storybookable.com) - Custom children's books made with AI
 - [Tadabbur](https://tadabbur.xyz) - Learn Quranic Arabic
+- [muxscale](https://muxscale.com/) - Monitor and unblock your coding agents from your phone
 - [tabmux](https://github.com/moaazsidat/tabmux) - Session management for kitty terminal with coding agents in mind
 - [gpuvisor](https://github.com/moaazsidat/gpuvisor) - Quick view GPU stats in menubar on Linux
 
